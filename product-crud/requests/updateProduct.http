@@ -1,0 +1,7 @@
+PUT http://localhost:5000/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Smartphone Pro",
+  "price": 30000
+}
